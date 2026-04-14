@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copy Tracker | Edge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-main">
+        <h1>Copy Tracker</h1>
+        <div class="header-tools">
+          <div class="status-badge" id="statusBadge" title="Tracking status">Live</div>
+          <div class="stats" id="itemCount">0 items</div>
+        </div>
+      </div>
+      <div class="search-wrapper">
+        <input type="text" id="searchInput" placeholder="Search your history..." autocomplete="off">
+      </div>
+    </header>
+
+    <main id="historyList">
+      <!-- Items will be injected here -->
+      <div class="empty-state">
+        <div class="empty-icon">📁</div>
+        <p class="empty-text">Your history is empty</p>
+        <p class="empty-hint">Copied text will automatically appear here.</p>
+      </div>
+    </main>
+
+    <footer>
+      <button id="clearAll" class="btn btn-secondary" title="Clear all unpinned items">
+        <span>🗑️</span> Clear Unpinned
+      </button>
+      <button id="exportJson" class="btn btn-primary" title="Export as plain text file">
+        <span>📥</span> Export History
+      </button>
+    </footer>
+  </div>
+  
+  <!-- Notification Toast -->
+  <div id="toast" class="toast">Copied to clipboard</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
